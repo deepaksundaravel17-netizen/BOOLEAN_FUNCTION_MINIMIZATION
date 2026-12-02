@@ -42,7 +42,7 @@ assign F = (~A & ~B & ~C &~D) |
 			  ( A & ~C & ~D)     |
 			  (~B &  C & ~D)     |
 			  (~A &  B &  C)     |
-			  ( B & ~C &  D);
+			  ( B & ~C &  D)
 			  
 endmodule
 ~~~
