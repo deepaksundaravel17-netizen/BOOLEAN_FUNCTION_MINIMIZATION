@@ -61,8 +61,8 @@ Developed by: DEEPAK S
 
 **Timing Diagram**
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-22 115504" src="https://github.com/user-attachments/assets/5a61bb70-f030-4a70-8872-617de92a6c90" />
-
+<img width="1622" height="837" alt="Screenshot 2026-12-02 140219" src="https://github.com/user-attachments/assets/bd33f3d4-06e7-41a3-8ab9-3137a94f9cc1" />
+>
 
 
 **Result:**
